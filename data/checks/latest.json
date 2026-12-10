@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:12:17Z",
+ "generated": "2026-12-10T01:08:07Z",
  "latest": {
   "pravo-sakha|russia/sakha/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1488,
     "source_in_scope": 1488
    },
-   "check_id": "ru-pravo-sakha-20261209T155041Z",
+   "check_id": "ru-pravo-sakha-20261210T004233Z",
    "commits": null,
    "corpus": "russia/sakha/acts",
    "error": null,
-   "finished": "2026-12-09T15:51:21Z",
+   "finished": "2026-12-10T00:43:19Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region14: 1488 law-type documents listed (every page read); 1488 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1488 law-type documents in block region14; newest published 2026-11-30",
    "source": "pravo-sakha",
-   "started": "2026-12-09T15:50:41Z",
+   "started": "2026-12-10T00:42:33Z",
    "unexplained": 0,
    "update": {
     "parts": []
