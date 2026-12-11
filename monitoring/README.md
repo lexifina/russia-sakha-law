@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Sakha Republic (Yakutia) only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:43 UTC, Sakha Republic (Yakutia): Official Internet Portal of Legal Information (region14): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:05 UTC, Sakha Republic (Yakutia): Official Internet Portal of Legal Information (region14): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Sakha Republic (Yakutia): Official Internet Portal of Legal Information (region14)](http://publication.pravo.gov.ru/documents/block/region14) | `zakony-<year>/` | daily | 2026-12-10 00:43 UTC | no change | watched |
+| [Sakha Republic (Yakutia): Official Internet Portal of Legal Information (region14)](http://publication.pravo.gov.ru/documents/block/region14) | `zakony-<year>/` | daily | 2026-12-10 00:43 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:05](checks/2026-12.md#ru-pravo-sakha-20261211t150538z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:05](checks/2026-12.md#ru-pravo-sakha-20261211t140545z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:06](checks/2026-12.md#ru-pravo-sakha-20261211t130601z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:05](checks/2026-12.md#ru-pravo-sakha-20261211t120546z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:20](checks/2026-12.md#ru-pravo-sakha-20261211t112033z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:05](checks/2026-12.md#ru-pravo-sakha-20261211t100536z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:05](checks/2026-12.md#ru-pravo-sakha-20261211t090538z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:13](checks/2026-12.md#ru-pravo-sakha-20261211t051330z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:42](checks/2026-12.md#ru-pravo-sakha-20261210t004233z) | pravo-sakha | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:50](checks/2026-12.md#ru-pravo-sakha-20261209t155041z) | pravo-sakha | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:58](checks/2026-12.md#ru-pravo-sakha-20261208t055831z) | pravo-sakha | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
