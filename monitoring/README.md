@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Sakha Republic (Yakutia) only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-11 15:05 UTC, Sakha Republic (Yakutia): Official Internet Portal of Legal Information (region14): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-12 15:05 UTC, Sakha Republic (Yakutia): Official Internet Portal of Legal Information (region14): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-12 15:05](checks/2026-12.md#ru-pravo-sakha-20261212t150525z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 14:05](checks/2026-12.md#ru-pravo-sakha-20261212t140525z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 13:05](checks/2026-12.md#ru-pravo-sakha-20261212t130528z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 12:05](checks/2026-12.md#ru-pravo-sakha-20261212t120528z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 11:05](checks/2026-12.md#ru-pravo-sakha-20261212t110530z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 10:05](checks/2026-12.md#ru-pravo-sakha-20261212t100531z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 09:05](checks/2026-12.md#ru-pravo-sakha-20261212t090527z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 08:05](checks/2026-12.md#ru-pravo-sakha-20261212t080534z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 05:13](checks/2026-12.md#ru-pravo-sakha-20261212t051342z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 15:05](checks/2026-12.md#ru-pravo-sakha-20261211t150538z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 14:05](checks/2026-12.md#ru-pravo-sakha-20261211t140545z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 13:06](checks/2026-12.md#ru-pravo-sakha-20261211t130601z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
