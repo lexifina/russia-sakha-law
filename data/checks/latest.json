@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:10:17Z",
+ "generated": "2026-12-12T15:10:02Z",
  "latest": {
   "pravo-sakha|russia/sakha/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-sakha-20261211T150538Z",
+   "check_id": "ru-pravo-sakha-20261212T150525Z",
    "commits": null,
    "corpus": "russia/sakha/acts",
    "error": "RuntimeError: russia-sakha-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:39Z",
+   "finished": "2026-12-12T15:05:26Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-sakha",
-   "started": "2026-12-11T15:05:38Z",
+   "started": "2026-12-12T15:05:25Z",
    "unexplained": 0,
    "verify": null
   }
