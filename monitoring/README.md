@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Sakha Republic (Yakutia) only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Sakha Republic (Yakutia): Official Internet Portal of Legal Information (region14): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Sakha Republic (Yakutia): Official Internet Portal of Legal Information (region14): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-sakha-20261226t211046z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-sakha-20261223t080616z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:12](checks/2026-12.md#ru-pravo-sakha-20261223t051203z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ru-pravo-sakha-20261222t150605z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:06](checks/2026-12.md#ru-pravo-sakha-20261222t140618z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:05](checks/2026-12.md#ru-pravo-sakha-20261222t130551z) | pravo-sakha | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:54](checks/2026-11.md#ru-pravo-sakha-20261129t055452z) | pravo-sakha | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:00](checks/2026-11.md#ru-pravo-sakha-20261128t060041z) | pravo-sakha | 11 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-sakha-law/compare/f9d0d701eb6f...7be337593275) |
 | [2026-11-27 05:50](checks/2026-11.md#ru-pravo-sakha-20261127t055044z) | pravo-sakha | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:55](checks/2026-11.md#ru-pravo-sakha-20261126t055556z) | pravo-sakha | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:30](checks/2026-11.md#ru-pravo-sakha-20261125t063059z) | pravo-sakha | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:41](checks/2026-11.md#ru-pravo-sakha-20261124t144142z) | pravo-sakha | 12 | 20 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-sakha-law/compare/01193d0fc258...89824883786b) |
 
 ## Check it yourself
 
